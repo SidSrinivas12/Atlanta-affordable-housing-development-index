@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlanta Public Parcels: Housing Development Dashboard</title>
+<link rel="stylesheet" href="src/styles.css">
+</head><body><div class="wrap">
+<h1>Atlanta public parcels: housing development screen</h1>
+<p class="sub">60 publicly owned vacant sites, scored on the Composite Housing Development Index. Each slider is a minimum; switch a filter to N/A to ignore it.</p>
+<div class="filters" id="filters"></div>
+<div class="bar"><span class="count" id="count" aria-live="polite" aria-live="polite"></span><button class="btn" id="reset">Reset all</button><span class="sub" style="margin:0">Composite filter is independent: it is derived from the other four, so it is applied alongside them (AND).</span></div>
+<div class="grid">
+<div class="card"><div class="tw"><table id="tbl"><thead></thead><tbody></tbody></table></div></div>
+<div class="card"><div class="mapw"><div class="sub" style="margin:0 4px 4px"><b>Schematic map</b>: positions are approximate (neighborhood-level)</div><svg id="map" viewBox="0 0 560 560" role="img" aria-label="Map of the 60 sites"></svg></div>
+<div class="leg"><span><i style="background:var(--s1)"></i>matches filters (stronger color = higher composite)</span><span><i style="background:var(--dim)"></i>filtered out</span><span><i style="background:var(--sel)"></i>selected</span><span>dot size = acres</span></div>
+<div class="det" id="det">Click a row or a dot for the full score breakdown.</div>
+<div class="note"><b>Map positions are approximate</b> (neighborhood-level, not parcel-level). For exact points paste CSV lines <code>n,lat,lon</code> below.<textarea id="ll" placeholder="1,33.6760,-84.4900"></textarea></div></div>
+</div>
+</div><div id="tip"></div>
+<script src="data/sites.js"></script>
+<script src="src/filters.js"></script>
+<script src="src/app.js"></script>
+</body></html>
