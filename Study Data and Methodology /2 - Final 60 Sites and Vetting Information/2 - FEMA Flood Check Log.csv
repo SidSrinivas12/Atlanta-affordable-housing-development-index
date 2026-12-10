@@ -1,0 +1,23 @@
+No.,Address,Parcel ID,Zoning,Flood Finding,Notes
+28,0 Rhodesia Ave SE,14 005700210461,R-4 (city layer + zoning map),none visible (FEMA NFHL),no flood hazard shading in NFHL view
+26,0 Camp Creek Pkwy SW,14F0036  LL0434,RG-3-C (city layer),Determined by visual review of the FEMA NFHL overlay: mostly in AE/floodway,buildable share <=25%; 0 points
+50,0 Camp Creek Pkwy SW,14F0036  LL0459,R-4 (city layer),Determined by visual review of the FEMA NFHL overlay: creek through lot; most in AE,buildable share <50%; 0 points
+29,0 Holtzclaw St SE,14 001300080552,I-2 (city layer),none visible (FEMA NFHL),no flood shading in view
+33,0 Moores Mill Rd NW,17 0231  LL0253,I-2 (city layer),none visible (FEMA NFHL),no flood shading in view
+35,0 Bolton Rd NW,17 0262  LL0404,I-1 (city layer),none visible (FEMA NFHL),no flood shading in view
+36,0 Martin Ct SE,14 0026  LL0408,R-4 (city layer),none at lot; nearest AE is the creek ~1/4 mi west (FEMA NFHL),no flood shading at lot
+44,0 Flynn Rd SE,14 003300010092,R-4 (city layer),none at lot; nearest AE/0.2% is a creek far east of the block (FEMA NFHL),
+46,0 Grange Ct SE,14 0026  LL0457,R-4 (city layer),none on wooded block; AE is South River corridor west of rail line (FEMA NFHL),no flood shading on lot area
+48,1567 Loring Dr NW,17 010900050520,R-4 (city layer),no 1% (SFHA) zone; 0.2% shaded X polygons nearby not at pin,treated as no regulatory flood
+16,2020 Alison Ct SW,14 016700040451,"MR-4A-C (adjacent 2031 Alison Ct parcel, City of Atlanta zoning map)",none on wooded strip; AE is south across the road (FEMA NFHL),same area as 2031 per vetting notes
+20,2031 Alison Ct SW,14 016700060095,"MR-4A-C (Official Zoning Map; Land Bank parcel, rezoned from RG-3/RG-4, Z-09-042)",none on wooded strip; AE is south across the road (FEMA NFHL),flood and zoning reviewed
+18,3762 M L King Jr Dr SW,14F001500030419,RG (PropZone R-G; RG-3 on adjacent lots),none visible (FEMA NFHL),flood and zoning reviewed; density uses RG-3 FAR 0.696
+27,0 Pegg Rd SW,14 0069  LL0646,R-4 (City of Atlanta zoning map),Determined by visual review of the FEMA NFHL overlay: AE/floodway creek crosses east side of ramp near south end of strip; roughly 25-45% of lot in AE,zoning R-4; buildable share band 1 (50-75%)
+30,0 Bagwell Dr SW,14 007000040275,R-4 (City of Atlanta zoning map),none at pin; nearest AE creek ~500 ft+ to the southeast (FEMA NFHL),flood and zoning reviewed
+37,0 Watkins St NW,17 0266  LL0061,"I-2 (adjacent lot, City of Atlanta zoning map)",no flood hazard recorded (team review),Chattahoochee edge; stream buffer not scored
+38,0 Watkins St NW,17 0266  LL0087,I-2 (City of Atlanta zoning map),no flood hazard recorded (team review),Chattahoochee edge; stream buffer not scored
+39,0 Watkins St NW,17 0266  LL0095,"I-2 (adjacent lot, City of Atlanta zoning map)",no flood hazard recorded (team review),Chattahoochee edge; stream buffer not scored
+40,1360 Fairmont Ave NW,17 018800011088,MR-2-C (zoning map; Invest Atlanta parcel; rezoned PDMU to MR-2-C Z-13-052),no mapped flood zone at lot (FEMA NFHL); AE ends at LIMIT OF STUDY upstream-northwest; creek ravine near strip is unmapped,flood and zoning reviewed; creek not mapped in FEMA layer
+41,234 Troy St NW,14 014200110148,RG-2 (zoning map; City of Atlanta parcel 1.751 ac),Determined by visual review of the FEMA NFHL overlay: pin falls inside large Zone AE area; majority of strip in AE,buildable share <50%; 0 points
+42,242 Troy St NW,14 014200110130,"RG-2 (adjacent strip, City of Atlanta zoning map)",Determined by visual review of the FEMA NFHL overlay: same AE area as 234 Troy St NW; majority in AE,buildable share <50%; 0 points
+43,250 Troy St NW,14 014200110114,"RG-2 (adjacent strip, City of Atlanta zoning map)",Determined by visual review of the FEMA NFHL overlay: same AE area; majority in AE; drainage channel on lot,buildable share <50%; 0 points
