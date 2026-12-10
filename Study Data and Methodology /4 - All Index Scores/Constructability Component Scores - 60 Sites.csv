@@ -1,0 +1,61 @@
+No.,Address,Parcel ID,Zoning District,Zoning (of 6),Environmental (of 5),Logistics (of 4),Constructability Total (of 15),Data Note
+1,0 Stone Rd SW,14 0227  LL0355,RG-3,4,5,3,12,
+2,0 Johnson Rd NW,17 0226  LL0250,RG-3,6,3,3,12,
+3,0 Benjamin E Mays Dr SW,14F0012  LL0317,RG-3,4,5,1,10,
+4,0 Darrah Dr SW,14F000400020090,R-4,0,5,3,8,
+5,104 Georgia Ave SE,14 005400011508,MRC-3-C,3,4,3,10,
+6,82 Sunset Ave NW,14 011000101764,SPI-19 SA6,3,4,3,10,
+7,2291 Jonesboro Rd SE,14 0027 LL1348,RG-2,6,4,4,14,
+8,0 Fairway Cir SW,14F006600060596,R-4,0,5,3,8,
+9,0 Hedgewood Dr NW,14 021100040267,R-4,0,5,2,7,
+10,0 Bolton Rd NW,14F001500040244,R-4,0,5,2,7,
+11,0 Alfred Rd NW,14F001600030509,R-4,0,5,2,7,
+12,0 Sahara Dr SW,14F006600010161,R-4,0,5,2,7,
+13,0 Livermore St SE,14 0040  LL0061,I-2,1,5,2,8,
+14,0 Lang Dr SW,14 007000091039,R-4,0,5,2,7,
+15,0 Indigo Ln NW,14 020900050468,R-4,0,3,3,6,
+16,2020 Alison Ct SW,14 016700040451,MR-4A-C,5,5,2,12,Zoning district from adjacent parcel (2031 Alison Ct SW); road access from parcel geometry
+17,0 Harper Rd SE,14 005900040643,R-4,0,3,2,5,
+18,3762 M L King Jr Dr SW,14F001500030419,RG (prov. RG-3),5,5,2,12,Zoning district per adjacent parcels; road access from parcel geometry
+19,0 Ajax Dr NW,17 024600050565,R-4A,0,2,3,5,
+20,2031 Alison Ct SW,14 016700060095,MR-4A-C,5,5,2,12,Road access from parcel geometry
+21,0 Kimberley Ct SW,14 020400020441,R-3,0,3,3,6,
+22,0 Upshaw St SW,14 007200040133,R-4A,0,2,2,4,
+23,0 Old Hapeville Rd SW,14 0068  LL0969,R-4,0,5,1,6,
+24,0 Glenrose Cir SW,14 006700050493,R-4,0,2,2,4,
+25,0 Hutchens Rd SE,14 003000020615,R-4,0,2,3,5,
+26,0 Camp Creek Pkwy SW,14F0036  LL0434,RG-3-C,3,2,3,8,Flood share determined by visual review of the FEMA NFHL overlay (mostly in AE zone)
+27,0 Pegg Rd SW,14 0069  LL0646,R-4,0,3,3,6,Flood share determined by visual review of the FEMA NFHL overlay (25-45% in AE zone)
+28,0 Rhodesia Ave SE,14 005700210461,R-4,0,5,3,8,Buildable share from map review
+29,0 Holtzclaw St SE,14 001300080552,I-2,1,5,2,8,Road access from parcel geometry
+30,0 Bagwell Dr SW,14 007000040275,R-4,0,5,3,8,
+31,0 Henry St NW,17 0151  LL0432,I-1,1,5,3,9,
+32,0 Cascade Rd SW,14 020100070126,R-3,0,5,3,8,
+33,0 Moores Mill Rd NW,17 0231  LL0253,I-2,1,5,2,8,Road access from parcel geometry
+34,0 Bolton Rd NW,17 023000040929,C-1-C,3,5,2,10,
+35,0 Bolton Rd NW,17 0262  LL0404,I-1,1,5,2,8,Road access from parcel geometry
+36,0 Martin Ct SE,14 0026  LL0408,R-4,0,5,2,7,Road access from parcel geometry
+37,0 Watkins St NW,17 0266  LL0061,I-2,1,5,3,9,Zoning district from adjacent parcel (zoning map)
+38,0 Watkins St NW,17 0266  LL0087,I-2,1,5,3,9,
+39,0 Watkins St NW,17 0266  LL0095,I-2,1,5,3,9,Zoning district from adjacent parcel (zoning map)
+40,1360 Fairmont Ave NW,17 018800011088,MR-2-C,3,5,2,10,Creek not mapped in FEMA layer
+41,234 Troy St NW,14 014200110148,RG-2,4,2,2,8,Flood share determined by visual review of the FEMA NFHL overlay (majority in AE zone)
+42,242 Troy St NW,14 014200110130,RG-2,4,2,2,8,Flood share determined by visual review of the FEMA NFHL overlay (majority in AE zone); zoning district from adjacent parcel (zoning map)
+43,250 Troy St NW,14 014200110114,RG-2,4,2,2,8,Flood share determined by visual review of the FEMA NFHL overlay (majority in AE zone); zoning district from adjacent parcel (zoning map)
+44,0 Flynn Rd SE (fronts McCoy Rd SE),14 003300010092,R-4,0,5,2,7,
+45,0 Macon Dr SW,14 007100010723,R-4,0,4,2,6,
+46,0 Grange Ct SE,14 0026  LL0457,R-4,0,5,3,8,
+47,0 Saint Paul Ave NW,17 025000030131,R-4A,0,5,2,7,
+48,1567 Loring Dr NW,17 010900050520,R-4,0,5,2,7,
+49,0 North Camp Creek Pkwy,14 0254  LL0294,RG-2,4,4,3,11,
+50,0 Camp Creek Pkwy SW,14F0036  LL0459,R-4,0,2,3,5,Flood share determined by visual review of the FEMA NFHL overlay (creek through lot)
+51,3492 Roxboro Rd NE,17 000900040142,SPI-12 SA2,3,5,2,10,
+52,485 West Lake Ave NW,14 014600070223,R-4A,0,5,2,7,
+53,0 North Ave NW (1601 + 1617),14 014600070074 + 14 014600070066,R-4A,0,5,2,7,
+54,0 Meldon Ave SW,14 0072  LL0344,RG-2,4,5,3,12,City layer zoning fields differ (RG-3-C and RG-2)
+55,0 Manford Rd SW,14 0088  LL0148,R-4,0,5,3,8,
+56,0 Gun Club Rd NW,17 0247  LL1105,RG-3,6,3,3,12,
+57,0 Thomasville Blvd SE,14 0026  LL0515,R-4,0,5,3,8,
+58,0 Grange Dr SE,14 002600010737,R-4,0,5,3,8,
+59,865 Grant Ter SE,14 005400090890,R-4A,0,5,3,8,
+60,885 North Eugenia Pl NW,14 017600050046,R-4A,0,5,3,8,
